@@ -31,15 +31,15 @@
   },
   "dependencies": {
     "@portabletext/react": "^3.0.11",
+    "@sanity/icons": "^2",
     "@sanity/incompatible-plugin": "^1.0.4",
+    "@sanity/ui": "^2",
     "react-syntax-highlighter": "^15.5.0",
     "swr": "^2.2.5"
   },
   "devDependencies": {
-    "@sanity/icons": "^2.10.2",
     "@sanity/pkg-utils": "^4.2.4",
     "@sanity/plugin-kit": "^3.1.10",
-    "@sanity/ui": "^2.0.3",
     "@types/react": "^18.2.57",
     "@types/react-syntax-highlighter": "^15.5.11",
     "@typescript-eslint/eslint-plugin": "^7.0.2",
@@ -64,9 +64,7 @@
     "typescript": "^5.3.3"
   },
   "peerDependencies": {
-    "@sanity/icons": "^2",
     "@sanity/telemetry": "^0.7.7",
-    "@sanity/ui": "^2",
     "react": "^18",
     "sanity": "^3"
   },
